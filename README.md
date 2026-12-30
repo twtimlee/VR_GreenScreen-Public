@@ -8,7 +8,7 @@ VR GreenScreen 是 Windows 桌面程式，用 AI 拿掉 VR 影片的背景，只
 
 適合手上有 VR180 影片，想用混合實境觀看，或想把人物拿去剪輯、合成的人。影片都在自己的電腦上處理，不會上傳。
 
-這個頁面只介紹功能。完整程式已經可以使用，原始碼沒有公開，有興趣的話可以[聯絡我](https://github.com/twtimlee/VR_GreenScreen-Public/issues/new)。
+這個頁面只介紹功能。完整程式已經可以使用，原始碼沒有公開，有興趣的話可以寄信聯絡我：[timlee@muse.ai](mailto:timlee@muse.ai)。
 
 ![VR GreenScreen 的操作介面，由上到下是輸入與輸出、畫質等級、Auto Tune 結果和待處理的影片清單](https://raw.githubusercontent.com/twtimlee/VR_GreenScreen-Public/images/interface.png)
 
@@ -71,7 +71,7 @@ VR GreenScreen 是 Windows 桌面程式，用 AI 拿掉 VR 影片的背景，只
 
 ## 聯絡
 
-對完整程式有興趣，或想問功能怎麼運作，可以[開一則 Issue](https://github.com/twtimlee/VR_GreenScreen-Public/issues/new)（需要 GitHub 帳號）。Issue 的內容所有人都看得到，請不要寫個人資料。
+對完整程式有興趣，或想問功能怎麼運作，可以寄信到 [timlee@muse.ai](mailto:timlee@muse.ai)。
 
 ---
 
@@ -83,7 +83,7 @@ It works on VR180 video: stereo video with a separate picture for each eye, cove
 
 It is for people who have VR180 videos and want to watch them in mixed reality, or who want to use the person in editing and compositing (combining pictures from different sources). All processing happens on your own computer, and nothing is uploaded.
 
-This page is only an introduction. The full program works, but its source code is not public. If you are interested, [contact me](https://github.com/twtimlee/VR_GreenScreen-Public/issues/new).
+This page is only an introduction. The full program works, but its source code is not public. If you are interested, email me at [timlee@muse.ai](mailto:timlee@muse.ai).
 
 ![The VR GreenScreen window, showing input and output, the quality level, Auto Tune results and the queue](https://raw.githubusercontent.com/twtimlee/VR_GreenScreen-Public/images/interface.png)
 
@@ -146,4 +146,4 @@ Background removal uses the open-source model [Robust Video Matting](https://git
 
 ### Contact
 
-If you are interested in the full program or want to ask how something works, [open an Issue](https://github.com/twtimlee/VR_GreenScreen-Public/issues/new) (a GitHub account is needed). Issues are visible to everyone, so please do not include personal data.
+If you are interested in the full program or want to ask how something works, email [timlee@muse.ai](mailto:timlee@muse.ai).
